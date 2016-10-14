@@ -1,5 +1,3 @@
-# interswellar
-
 # Local development
 
 Set up your environment:
