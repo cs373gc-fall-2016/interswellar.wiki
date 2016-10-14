@@ -2,9 +2,14 @@
 
 **Group Members**
 
-Sami Glasco | 
-Denise Ly |
-Nathan Poag | 
-Charlotte Sheng | 
-David Shi | 
-Chenyang Wang |
+Sami Glasco |  
+
+Denise Ly |  
+
+Nathan Poag |   
+
+Charlotte Sheng |   
+
+David Shi |   
+
+Chenyang Wang |   
