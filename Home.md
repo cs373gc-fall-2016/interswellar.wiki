@@ -1,7 +1,7 @@
 **Group SwedishFish**
 
 **Group Members**  
-Sami Glasco | https://github.com/TheFireFerret
+Sami Glasco | https://github.com/TheFireFerret    
 Denise Ly | https://github.com/denisely    
 Nathan Poag | https://github.com/nazopo     
 Charlotte Sheng | https://github.com/charharharhar    
