@@ -3,7 +3,6 @@
 **Group Members**
 
 Sami Glasco |  
-
 Denise Ly |  
 
 Nathan Poag |   
