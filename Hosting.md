@@ -1,5 +1,4 @@
 # interswellar
-spaaace
 
 # Local development
 
