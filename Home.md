@@ -1,4 +1,4 @@
-**Group SwedishFish**
+**Group SWEdish fish**
 
 **Group Members**  
 Sami Glasco | https://github.com/TheFireFerret    
