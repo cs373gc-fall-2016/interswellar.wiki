@@ -1,4 +1,4 @@
-# Local development
+# <a name = "local_dev"></a>Local development
 
 Set up your environment:
 ```
@@ -22,8 +22,8 @@ python application.py
 ```
 (Control-C to quit the app)
 
-
-# Manually deploy changes to AWS (not recommended)
+<a name = "local_dev"></a>
+# <a name = "man_dep"></a> Manually deploy changes to AWS (not recommended)
 
 This is not the recommended way to deploy code. The recommended way to deploy
 code is through Travis CI; so only use this method if Travis is broken or we
