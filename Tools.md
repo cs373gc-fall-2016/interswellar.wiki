@@ -3,6 +3,7 @@ Front-end, back-end, embedding-media services
 
 
 ### <a name="back_end"></a> Back-End
+JavaScript & (Angular | React)
 
-
-### <a name="front_end"></a> Front-End
+### <a name="front_end"></a> Front-End  
+Flask & Python
