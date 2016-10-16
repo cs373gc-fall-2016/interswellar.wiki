@@ -3,6 +3,9 @@ Front-end, back-end, embedding-media services
 
 ### <a name="front_end"></a> Front-End  
 Flask & Python
+jQuery
+Bootstrap
+carousel from https://www.sitepoint.com/full-screen-bootstrap-carousel-random-initial-image/ 
 
 ### <a name="back_end"></a> Back-End
 JavaScript & (Angular | React)
