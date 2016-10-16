@@ -6,5 +6,7 @@ Flask & Python
 jQuery  
 Bootstrap  
 carousel adapted from https://www.sitepoint.com/full-screen-bootstrap-carousel-random-initial-image/   
+https://getmdl.io
+
 ### <a name="back_end"></a> Back-End
 JavaScript & (Angular | React)
