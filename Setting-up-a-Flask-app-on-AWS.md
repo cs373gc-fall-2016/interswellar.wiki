@@ -31,7 +31,7 @@ AWS has an all-in-one software stack called Elastic Beanstalk which supports pyt
 * Rename the default environment given to us by AWS to interswellar-prod
 * Set interswellar-prod's CNAME to interswellar-prod.us-east-1.elasticbeanstalk.com
 * In interswellar-prod's software configuration, map the /static/ path to interswellar/static/
-* Set up an IAM user called interswellar-dev and grant them permissions to modify the elastic beanstalk environment and deploy new application versions. Make sure the copy down the AWS Access Key and Secret Key.
+* Set up an IAM user called interswellar-dev and grant them permissions to modify the elastic beanstalk environment and deploy new application versions. Make sure to copy down the AWS Access Key and Secret Key.
 
 # Configuring the AWS environment
 The easiest way to configure and deploy the Flask app manually to AWS is through the Elastic Beanstalk CLI, or `eb`. We installed the CLI locally on the lab machines with 
