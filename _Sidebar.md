@@ -4,6 +4,4 @@
 * [Tools](https://github.com/TheFireFerret/interswellar/wiki/Tools)  
   * [Front-End](https://github.com/TheFireFerret/interswellar/wiki/Tools#front_end)  
   * [Back-End](https://github.com/TheFireFerret/interswellar/wiki/Tools#back_end)    
-* [Hosting](https://github.com/TheFireFerret/interswellar/wiki/Hosting)  
-  * [Local Development](https://github.com/TheFireFerret/interswellar/wiki/Hosting#local_dev)  
-  * [Manually deploy changes to AWS](https://github.com/TheFireFerret/interswellar/wiki/Hosting#man_dep)  
+* [Ops/Hosting](https://github.com/cs373gc-fall-2016/interswellar/wiki/Setting-up-a-Flask-app-on-AWS) 
