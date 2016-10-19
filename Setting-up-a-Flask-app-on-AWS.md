@@ -5,14 +5,14 @@ AWS expects our Flask app to be organized in a particular way. Since we want to 
 
 ```
 /interswellar
-   /__init__.py
-   /views.py
-   /static
-     /bootstrap.min.css
-   /templates
-     /index.html
-  /application.py
-  /requirements.txt
+    /__init__.py
+    /views.py
+    /static
+        /bootstrap.min.css
+    /templates
+        /index.html
+/application.py
+/requirements.txt
 ```
 
 The requirements.txt file lists all the requirements needed to run the python program. This is the result of `pip freeze > requirements.txt`, assuming you are in the Flask virtualenv. The application.py file is sort of like the main method of your application. Elastic Beanstalk will basically run the following code in the root of your app to launch the application (not actually this because of security):
