@@ -19,7 +19,9 @@ Flask-SQLAlchemy from http://flask-sqlalchemy.pocoo.org/2.1/
 
 PostgreSQL
 
+Travis-CI
 
+UnitTest
 
 
 can use https://api.github.com/repos/cs373gc-fall-2016/interswellar/stats/contributors for live commit counts and things like that
