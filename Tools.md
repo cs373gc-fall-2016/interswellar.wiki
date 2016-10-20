@@ -9,8 +9,11 @@ parallax.js
 React
 
 ### <a name="back_end"></a> Back-End
+Amazon Web Services Elastic Beanstalk
 Flask & Python
+SQLAlchemy
 Flask-SQLAlchemy from http://flask-sqlalchemy.pocoo.org/2.1/
+PostgreSQL
 
 
 
