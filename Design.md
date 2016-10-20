@@ -1,17 +1,14 @@
-**Purpose**  
-The purpose of the Apiary API is to document the necessary URL's and paths for scraping data and to understand the attributes and the formats of the returned data.
+**Stars Endpoint**  
+The stars endpoint generates a list of all of the publications and information about the stars in JSON format.
 
-**/stars**  
-Access the stars endpoint to see a list of all of the stars.  
+**Constellations Endpoint**  
+The constellations endpoint generates a list of all of the publications and information about the constellations in JSON format. 
 
-**/constellations**  
-Access the constellations' endpoint to see a list of all of the constellations.  
+**Publications Endpoint**  
+The publications endpoint generates a list of all of the publications and information about the publications in JSON format.
 
-**/publications**  
-Access the publications' endpoint to see a list of all of the publications.  
-
-**/exoplanets**  
-Access the exoplanets' endpoint to see a list of all of the exoplanets.  
+**Exoplanet Endpoint**  
+The exoplanets endpoint generates a list of all of the exoplanets and information about the exoplanets in JSON format.
 
 **Data Sources**   
 http://exoplanetarchive.ipac.caltech.edu/docs/program_interfaces.html  
