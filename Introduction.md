@@ -5,7 +5,10 @@ Use Cases : :comet:
 
 ## Introduction
 
-InterSWEllar is a website that allows users to explore some of outer space's greatest wonders. This website offers information on stars, exoplanets, constellations, and publications.
+Interswellar is a website that allows users to explore some of outer space's greatest wonders. This website offers information on stars, exoplanets, constellations, and publications.
 
 ## Use Cases
-This website scrapes information from Wikipedia and 
+Interswellar utilizes information scraped from Wikipedia and other sources
+
+*Discover*
+Got a research report due? Just plain curious? Users could find important facts about specific stars, along with even more information on related objects. 
