@@ -10,5 +10,6 @@ Interswellar is a website that allows users to explore some of outer space's gre
 ## Use Cases
 Interswellar utilizes information scraped from Wikipedia and other sources
 
-*Discover*
+__Discover__
+
 Got a research report due? Just plain curious? Users could find important facts about specific stars, along with even more information on related objects. 
