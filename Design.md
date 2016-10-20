@@ -1,4 +1,4 @@
-**Purpose**
+**Purpose**  
 The purpose of the Apiary API is to document the necessary URL's and paths for scraping data and to understand the attributes and the formats of the returned data.
 
 **/stars**  
