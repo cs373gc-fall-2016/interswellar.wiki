@@ -7,3 +7,6 @@ Nathan Poag | https://github.com/nazopo
 Charlotte Sheng | https://github.com/charharharhar    
 David Shi | https://github.com/dshimo   
 Chenyang Wang | https://github.com/jedyobidan   
+
+**Project Leads**
+Phase 1: David Shi
