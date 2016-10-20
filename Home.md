@@ -1,5 +1,4 @@
-:tropical_fish: :fish: :fish_cake: **Group SWEdish fish** :fish_cake: :fish: :tropical_fish:
-> Insert some fancy description that makes it sound like we know what we're doing
+**Group SWEdish fish**
 
 **Group Members**  
 Sami Glasco | https://github.com/TheFireFerret    
