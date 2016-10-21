@@ -16,35 +16,30 @@ Interswellar may seem like a database meant for astronomers and scientists, but 
 ## About the Team Members
 
 ### David Shi
-**About**  
 David Shi is a senior studying computer science at The University of Texas at Austin. Although he hasn't chosen a specialty to study, he has found interest in working in systems management and security. David Shi currently works on the Cloud Systems Management team at IBM stationed in Austin.
 
 **Responsibility**  
 As part of the back-end team, David Shi worked on setting up the database and helped design tests for it. David Shi was also tasked with writing small excerpts, like the ones you see on the 'About' page.
 
 ### Sami Glasco
-**About**  
 Sami Glasco is a senior studying computer science at the University of Texas at Austin. He acts as a treasurer in both the Harry Potter Alliance and Texas Table Top. In his free time, Sami enjoys playing quidditch and pretending he's a wizard, too.
 
 **Responsibility**  
 As part of the front-end team, Sami's responsibilities included 
 
 ### Denise Ly
-**About**  
 Denise Ly is a senior studying computer science at the University of Texas at Austin.
 
 **Responsibility**  
 As part of the front-end team, Denise acted as the React guru and was heavily responsible for ensuring that the data properly populated the tables.
 
 ### Charlotte Sheng
-**About**  
 Charlotte Sheng is a senior studying computer science at the University of Texas at Austin. She enjoys the outdoors and likes to spend her hours outside being active if the weather is nice. Charlotte has interests in data, security, and is currently exploring other fields to better gauge where she wants to end up in the future.
 
 **Responsibility**  
 As part of the front-end team, Charlotte helped find additional pieces of data points that could be connected. She also created the UML diagram and updated portions of the Wiki.
 
 ### Nathan Poag
-**About**  
 Nathan is a fourth year computer science major at UT Austin. Right now he currently has an interest in full stack development due to a desire to be well-rounded in all areas of web development. He prefers to use React for the front end due to its ability to keep track of the webpage's state. Though he would not be afraid to add a few angular directives on top of the React code as well. While he does enjoy playing around with HTML and CSS, he does not like to do things that have already been done by others. As a result of this, he also enjoys using the Bootstrap framework in order to get the front-end working quickly. For the back-end, Nathan prefers to use the Flask framework due to its lightweight functionality that makes it simple to set up a web application's back-end. For deployment, he prefers to use Amazon Web Services since it is today's current gold standard for hosting web applications. This fact paired along with its impeccable reliability means that the two of them will have a relationship that will last for a while. Nathan has also ventured into the area of mobile computing by creating an iOS mobile application that was accepted in the App Store. In the future, Nathan hopes to use the React skills he has gained in order to use React Native for the front end of any future mobile apps he builds.
 
 **Responsibility**  
