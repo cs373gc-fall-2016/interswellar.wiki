@@ -1,7 +1,7 @@
 **Group SWEdish fish**
 
 **Group Members**  
-Sami Glasco | https://github.com/TheFireFerret    
+#Sami Glasco | https://github.com/TheFireFerret    
 Sami Glasco is a senior studying computer science at the University of Texas at Austin. He acts as a treasurer in both the Harry Potter Alliance and Texas Table Top. In his free time, Sami enjoys playing quidditch and pretending he's a wizard, too.  
 As a part of the front-end team, Sami's responsibilites included 
 
