@@ -11,3 +11,5 @@ The publications endpoint generates a list of all of the publications and inform
 The exoplanets endpoint generates a list of all of the exoplanets and information about the exoplanets in JSON format. There are a total of five attributes for each exoplanet object. The five respective attributes are the following: the name of the exoplanet, the mass of the exoplanet, the radius of the exoplanet, the orbital period of the exoplanet, and the year that the exoplanet was discovered. There are two ways to retrieve an exoplanet or exoplanets. The first way is to retrieve a list of exoplanets and from that list each exoplanet object can be obtained. The second way is to retrieve a single exoplanet by attempting to reference an exoplanet by its primary key.
 
 The link to the full API documentation is [here](http://docs.interswellarapi.apiary.io/#).
+
+![](http://yuml.me/98b24dc6)
