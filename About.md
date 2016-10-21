@@ -38,7 +38,7 @@ As part of the front-end team, Denise acted as the React guru and was heavily re
 
 ### Charlotte Sheng
 **About**  
-Charlotte Sheng is a senior studying computer science at the University of Texas at Austin. She enjoys the outdoors and likes to spend her hours outside being active if the weather permits.
+Charlotte Sheng is a senior studying computer science at the University of Texas at Austin. She enjoys the outdoors and likes to spend her hours outside being active if the weather is nice. Charlotte has interest in data, security, and is currently exploring other fields to better gauge where she wants to end up in the future.
 
 **Responsibility**  
 As part of the front-end team, Charlotte helped find additional pieces of data points that could be connected.
