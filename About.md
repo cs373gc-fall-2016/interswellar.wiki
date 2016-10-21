@@ -1,4 +1,4 @@
-## About
+## <a name="project"></a> Project  
 
 **Description**  
 The Interswellar database is designed to beautifully present details about the wonders of space while simplifying your search for related objects. Start with a constellation and learn about the group of stars that form its recognizable pattern. Travel faster than any star ship and explore the exoplanets that orbit those stars. After you're done visiting those planets, come back to Earth and learn about the scientists who discovered them. At Interswellar, you can have your very own space adventure and make it back in time before dinner!
@@ -13,7 +13,7 @@ Interswellar may seem like a database meant for astronomers and scientists, but 
 
 
 
-## About the Team Members
+## <a name="team_members"></a> About the Team Members 
 
 ### David Shi
 David Shi is a senior studying computer science at The University of Texas at Austin. Although he hasn't chosen a specialty to study, he has found interest in working in systems management and security. David Shi currently works on the Cloud Systems Management team at IBM stationed in Austin.
