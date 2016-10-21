@@ -1,6 +1,6 @@
 ## About
 
-**Description** 
+**Description:** 
 The Interswellar database is designed to beautifully present details about the wanderers of space while simplifying your search for related objects. Start with a constellation and learn about the group of stars that form its recognizable pattern. Travel faster than any star ship and explore the exoplanets that orbit those stars. After you're done visiting those planets, come back to Earth and learn about the scientists who discovered them. At Interswellar, you can have your very own space adventure and make it back in time before dinner!
 
 **Purpose:** 
