@@ -49,3 +49,9 @@ Nathan is a fourth year computer science major at UT Austin. Right now he curren
 
 **Responsibility**  
 Nathan has mainly been working on the back-end during this phase, but was not afraid to touch the front-end at times.
+
+### Chenyang Wang
+Young is a third year student studying computer science at UT Austin in the Turing Scholars Program. He enjoys setting up infrastructure and writing backend code. He also enjoys gaming, listening to podcasts, and working on side projects in his free time.
+
+**Responsibilities**
+Young is the primary Ops person for the team, working primarily with AWS infrastructure, continuous integration and deployment, and release engineering. He also works on the backend data management and APIs.
