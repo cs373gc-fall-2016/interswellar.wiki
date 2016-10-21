@@ -1,6 +1,8 @@
 * [Home](https://github.com/TheFireFerret/interswellar/wiki)  
 * [Introduction](https://github.com/TheFireFerret/interswellar/wiki/Introduction)  
 * [About](https://github.com/TheFireFerret/interswellar/wiki/About)  
+  * [Project](https://github.com/TheFireFerret/interswellar/wiki/Tools#project)  
+  * [Team Members](https://github.com/TheFireFerret/interswellar/wiki/Tools#team_members)    
 * [Design](https://github.com/TheFireFerret/interswellar/wiki/Design)  
 * [Tools](https://github.com/TheFireFerret/interswellar/wiki/Tools)  
   * [Front-End](https://github.com/TheFireFerret/interswellar/wiki/Tools#front_end)  
