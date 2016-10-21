@@ -26,12 +26,12 @@ Sami Glasco is a senior studying computer science at the University of Texas at 
 
 **Responsibility**  
 As part of the front-end team, Sami's responsibilities included 
-
+	
 ### Denise Ly
-Denise Ly is a senior studying computer science at the University of Texas at Austin.
+Denise is currently a senior studying Computer Science at The University of Texas at Austin \m/ In her spare time, she likes to play games, watch shows, and play piano. She is interested in front end development and wants to learn about game development.
 
 **Responsibility**  
-As part of the front-end team, Denise acted as the React guru and was heavily responsible for ensuring that the data properly populated the tables.
+For this project, Denise was a part of the front-end team. She was tasked with helping to create the web pages, and writing the React logic to render components on the pages.  
 
 ### Charlotte Sheng
 Charlotte Sheng is a senior studying computer science at the University of Texas at Austin. She enjoys the outdoors and likes to spend her hours outside being active if the weather is nice. Charlotte has interests in data, security, and is currently exploring other fields to better gauge where she wants to end up in the future.
