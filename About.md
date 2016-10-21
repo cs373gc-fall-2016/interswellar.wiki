@@ -21,3 +21,10 @@ David Shi is a senior studying computer science at The University of Texas at Au
 
 **Responsibility**  
 As part of the back-end team, David Shi worked on setting up the database and helped design tests for it. David Shi was also tasked with writing small excerpts, like the ones you see on the 'About' page.
+
+### Sami Glasco
+** About **  
+Sami Glasco is a senior studying computer science at the University of Texas at Austin. He acts as a treasurer in both the Harry Potter Alliance and Texas Table Top. In his free time, Sami enjoys playing quidditch and pretending he's a wizard, too.
+
+**Responsibility**
+As a part of the front-end team, Sami's responsibilites included 
