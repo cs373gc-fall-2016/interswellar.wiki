@@ -8,3 +8,16 @@ Planets and stars are big, but the space that they float in is even bigger. We w
 
 **Intended Users**  
 Interswellar may seem like a database meant for astronomers and scientists, but we know that there's a little curious astronaut in everyone who wants to more know about the things outside our known world. No matter who we are or what we study, we share the sky and our knowledge of it. This database is an open library for all users who seek to learn about the bright jewels of our sky.
+
+
+
+
+
+## About the Team Members
+
+### David Shi
+**About**  
+David Shi is a senior studying computer science at The University of Texas at Austin. Although he hasn't chosen a specialty to study, he has found interest in working in systems management and security. David Shi currently works on the Cloud Systems Management team at IBM stationed in Austin.
+
+**Responsibility**  
+As part of the back-end team, David Shi worked on setting up the database and helped design tests for it. David Shi was also tasked with writing small excerpts, like the ones you see on the 'About' page.
