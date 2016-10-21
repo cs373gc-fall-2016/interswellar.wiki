@@ -2,7 +2,7 @@
 
 **Group Members**  
 Sami Glasco | https://github.com/TheFireFerret    
-_Sami Glasco _ 
+_Sami Glasco_ 
 
 
 Denise Ly | https://github.com/denisely    
