@@ -10,4 +10,4 @@ Chenyang Wang | https://github.com/jedyobidan
 
 **Project Leads**  
 Phase 1: David Shi  
-Phase 2: 
+Phase 2: Sami Glasco
