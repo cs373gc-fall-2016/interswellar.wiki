@@ -1,3 +1,46 @@
+#Models
+
+These are the models represented in the database:
+
+**Stars**
+* `id`: Integer, _primary key_
+* `name`: String
+* `mass`: Float (in Sun masses)
+* `luminosity`: Float (logarithm in Sun brightness)
+* `temperature`: Float (in Kelvin)
+* `radius`: Float (in Sun radii)
+* `constellation_id`: Integer, _foreign key_
+* `publication_id`: Integer, _foreign key_
+
+**Exoplanets**
+* `id`: Integer, _primary key_
+* `name`: String
+* `mass`: Float (in Earth masses)
+* `radius`: Float (in Earth radii)
+* `orbital_period`: Float (in days)
+* `year_discovered1: Integer
+* `star_id`: Integer, _foreign key_
+* `publication_id`: Integer, _foreign key_
+
+**Constellation**
+* `id`: Integer, _primary key_
+* `name`: String
+* `abbrev`: String
+* `family`: String
+* `meaning`: String
+* `area`: Float (in square degrees)
+
+**Publication**
+* `id`: Integer, _primary key_
+* `ref`: String
+* `title`: String
+* `year`: Integer
+* `authors`: String
+* `journal`: String
+* `abstract`: String
+
+#API
+
 **Stars Endpoint**  
 The stars endpoint generates a list of all of the publications and information about the stars in JSON format. There are seven attributes that are returned from this endpoint. There are a total of five attributes that a star has. These attributes are: the name of the star, the mass of the star, the luminosity of the star, the temperature of the star, and the radius of the star. There are two ways to get data for a star or stars. The first way allows for the application to get a list of all the stars in the database while the second way allows for the application to get only one instance of a star. For the latter instance, the star needs to be in the database in order for the retrieval to be successful.
 
