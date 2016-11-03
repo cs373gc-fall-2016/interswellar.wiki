@@ -25,7 +25,7 @@ As part of the back-end team, David Shi worked on setting up the database and he
 Sami Glasco is a senior studying computer science at the University of Texas at Austin. He acts as a treasurer in both the Harry Potter Alliance and Texas Table Top. In his free time, Sami enjoys playing quidditch and pretending he's a wizard, too.
 
 **Responsibility**  
-As part of the front-end team, Sami's responsibilities included 
+As part of the front-end team, Sami created the base web page, the navigation semantics, and is responsible for the site aesthetics.
 	
 ### Denise Ly
 Denise is currently a senior studying Computer Science at The University of Texas at Austin \m/ In her spare time, she likes to play games, watch shows, and play piano. She is interested in front end development and wants to learn about game development.
