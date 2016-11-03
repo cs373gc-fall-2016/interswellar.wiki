@@ -1,4 +1,4 @@
-**Group SWEdish fish | IDB9 **
+**Group SWEdish fish** | ** IDB9 **
 
 **Group Members**  
 Sami Glasco | https://github.com/TheFireFerret  
