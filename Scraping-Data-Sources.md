@@ -50,7 +50,7 @@ This script queries SIMBAD to get a list of publications referencing each star, 
 This script queries ADS using the python [ads](https://pypi.python.org/pypi/ads/0.12.1) library. It pulls the standard data fields for publications from the data source and puts them in the database
 
 ## constel_data.py
-This script queries wikipedia for the (88 modern constellations)[https://en.wikipedia.org/wiki/88_modern_constellations] and their associated data fields.
+This script queries wikipedia for the [88 modern constellations](https://en.wikipedia.org/wiki/88_modern_constellations) and their associated data fields.
 
 ## star_constel.py
 This script queries SIMBAD for the [ICRS Coordinates](https://en.wikipedia.org/wiki/International_Celestial_Reference_System) of each star, then uses astropy to compute the constellation name given those coordinates, and stores that constellation reference in the db
