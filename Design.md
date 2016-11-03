@@ -18,7 +18,7 @@ These are the models represented in the database:
 * `mass`: Float (in Earth masses)
 * `radius`: Float (in Earth radii)
 * `orbital_period`: Float (in days)
-* `year_discovered1: Integer
+* `year_discovered`: Integer
 * `star_id`: Integer, _foreign key_
 * `publication_id`: Integer, _foreign key_
 
