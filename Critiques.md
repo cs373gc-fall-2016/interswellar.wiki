@@ -3,25 +3,25 @@
 ### What did we do well?  
 Star Chart
 
-## What did we learn?  
+### What did we learn?  
 A lot
 
-## What can we do better?  
+### What can we do better?  
 Yes
 
-## What puzzles us?  
+### What puzzles us?  
 Why
 
 # Critique of GreekMythology.me  
 
-## What did they do well?  
+### What did they do well?  
 Why
 
-## What did we learn from their website?  
+### What did we learn from their website?  
 Why
 
-## What can they do better?  
+### What can they do better?  
 Why
 
-## What puzzles us about their website?  
+### What puzzles us about their website?  
 Why
