@@ -1,6 +1,6 @@
 # User Stories  
 
-Our team used [PlanItPoker](http://www.planitpoker.com/), or we call "Planet Poker."
+Our team used [PlanItPoker](http://www.planitpoker.com/). We like to think of it as "Planet Poker."
 
 1.  
 2.  
