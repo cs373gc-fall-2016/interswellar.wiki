@@ -1,6 +1,6 @@
 # Critique of Interswellar.me  
 
-## What did we do well?  
+### What did we do well?  
 Star Chart
 
 ## What did we learn?  
