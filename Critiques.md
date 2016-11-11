@@ -4,7 +4,7 @@
 Star Chart
 
 ### What did we learn?  
-A lot
+**the value of friendship and that the bond we have allows us to transform into a giant robot**
 
 ### What can we do better?  
 Yes
