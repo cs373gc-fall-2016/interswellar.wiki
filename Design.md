@@ -1,4 +1,4 @@
-<a name="model"></a> #Models
+# <a name="model"></a> Models
 These are the models represented in the database:
 
 **Stars**
