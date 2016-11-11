@@ -4,9 +4,9 @@
   * [Project](https://github.com/TheFireFerret/interswellar/wiki/About#project)  
   * [Team Members](https://github.com/TheFireFerret/interswellar/wiki/About#team_members)    
 * [Design](https://github.com/TheFireFerret/interswellar/wiki/Design) 
-  * [Models]
-  * [RESTful API]
-  * [Search Capabilities]
+  * [Models](https://github.com/TheFireFerret/interswellar/wiki/Design#models) 
+  * [RESTful API](https://github.com/TheFireFerret/interswellar/wiki/Design#api) 
+  * [Search Capabilities](https://github.com/TheFireFerret/interswellar/wiki/Design#search) 
 * [Tools](https://github.com/TheFireFerret/interswellar/wiki/Tools)  
   * [Front-End](https://github.com/TheFireFerret/interswellar/wiki/Tools#front_end)  
   * [Back-End](https://github.com/TheFireFerret/interswellar/wiki/Tools#back_end)
