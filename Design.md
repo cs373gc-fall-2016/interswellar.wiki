@@ -1,5 +1,4 @@
-#Models
-
+# <a name="model"></a> #Models
 These are the models represented in the database:
 
 **Stars**
@@ -40,7 +39,7 @@ These are the models represented in the database:
 * `abstract`: String
 
 #API
-
+# <a name="api"></a> API
 **Stars Endpoint**  
 The stars endpoint generates a list of all of the publications and information about the stars in JSON format. There are seven attributes that are returned from this endpoint. There are a total of five attributes that a star has. These attributes are: the name of the star, the mass of the star, the luminosity of the star, the temperature of the star, and the radius of the star. The remaining two fields are foreign keys to establish relationships to the constellation where a star belongs and the publication for where the star was discovered/published. There are two ways to get data for a star or stars. The first way allows for the application to get a list of all the stars in the database while the second way allows for the application to get only one instance of a star. For the latter instance, the star needs to be in the database in order for the retrieval to be successful.
 
