@@ -3,7 +3,10 @@
 * [About](https://github.com/TheFireFerret/interswellar/wiki/About)  
   * [Project](https://github.com/TheFireFerret/interswellar/wiki/About#project)  
   * [Team Members](https://github.com/TheFireFerret/interswellar/wiki/About#team_members)    
-* [Design](https://github.com/TheFireFerret/interswellar/wiki/Design)  
+* [Design](https://github.com/TheFireFerret/interswellar/wiki/Design) 
+  * [Models]
+  * [RESTful API]
+  * [Search Capabilities]
 * [Tools](https://github.com/TheFireFerret/interswellar/wiki/Tools)  
   * [Front-End](https://github.com/TheFireFerret/interswellar/wiki/Tools#front_end)  
   * [Back-End](https://github.com/TheFireFerret/interswellar/wiki/Tools#back_end)
