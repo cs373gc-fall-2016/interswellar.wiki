@@ -54,3 +54,7 @@ The exoplanets endpoint generates a list of all of the exoplanets and informatio
 The link to the full API documentation is [here](http://docs.interswellarapi.apiary.io/#).
 
 ![](http://yuml.me/98b24dc6)
+
+# <a name="search"></a> Search Capabilities
+
+INSERT SOME NICE DESCRIPTION ABOUT SEARCH STUFF WAHOO
