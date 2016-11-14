@@ -15,10 +15,10 @@ Beside the obvious answer of confusing behavior, we would sometimes get even mor
 # Critique of GreekMythology.me  
 
 ### What did they do well?  
-*???????????????????????????????????*
+They had an interesting visual style of imitating ancient Greek vases and urns to display their data on Greek mythology. It feels like they maintain consistency with ancient Greek culture and it was a good aesthetic decision in our opinion.
 
 ### What did we learn from their website?  
-*We need patience. And boldness.*
+*We need patience. And boldness. Everything is relative.*
 
 ### What can they do better?  
 *such.*
