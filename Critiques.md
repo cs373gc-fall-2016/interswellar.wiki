@@ -1,16 +1,16 @@
 # Critique of Interswellar.me  
 
 ### What did we do well?  
-Star Chart
+If we had to choose only one thing we did well to show off, we would have to show the world the creative work done by our front end team. We believe that the aesthetic theme and design our Interswellar should capture the similar feeling of star watching. We put lots of effort into creating a visual balance of many objects in harmony in addition to having simplistic navigation and organization. We handpicked our background images to ensure we would have only the highest quality images that also agreed with our theme.  
 
 ### What did we learn?  
-*the value of friendship and that the bond we have allows us to transform into a giant robot*
+In the span of several weeks, we learned a lot about the work necessary to put together a database and a website. We can point out certain design implementations that we experimented with, but we feel that the knowledge we've learned about organizing our work and teams are much more important. When it comes to building a project in the real world, we have to be more conscious about documentation, work hours, schedule conflicts, and a lot more. Although Interswellar may be just a simple school project for SWE, it simulated a much closer experience to the real world than many other school projects. 
 
 ### What can we do better?  
 Yes
 
 ### What puzzles us?  
-*Sami is part of Texas Tabletop. Ask him. He likes puzzles. Don't listen to what he has to say about puzzles. Just trust.*
+Beside the obvious answer of confusing behavior, we would sometimes get even more confused about the lack of documentation over said behavior. For example, we had conflicting data between the data shown on a host site and the data we get from an API call. We tried debugging and consulting the documentation. In the end, we resolved the issue using uncommon tools and were very surprised to find the solution be as simple as it was. If only the author of the documentation had written one more sentence about the nature of the calls, we would have saved hours of trouble. It's possible that even the author wasn't aware of the bug and we'll give them the benefit of the doubt. Still, if the issue was known, it would have been preferred that they written about it since the problem would have been easily avoidable.
 
 # Critique of GreekMythology.me  
 
