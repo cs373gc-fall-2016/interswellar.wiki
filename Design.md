@@ -57,4 +57,4 @@ The link to the full API documentation is [here](http://docs.interswellarapi.api
 
 # <a name="search"></a> Search Capabilities
 
-INSERT SOME NICE DESCRIPTION ABOUT SEARCH STUFF WAHOO
+The search api allows for multi-word search over all models. Searching for a string will match case insensitively using the SQL ILIKE over all text fields. Searching for number will only search for exact matches. The API also supports two query combination modes for multi-word queries: AND and OR. In AND mode, only results that are present in the results for all words are listed; in OR mode, results that are present in any results are listed.
