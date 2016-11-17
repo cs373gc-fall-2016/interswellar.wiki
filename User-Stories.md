@@ -13,7 +13,7 @@ The problem here is that everyone needs to contribute a little so the score ende
 Estimated/Actual Time: 3 hrs / ? hrs  
 ### 4. Refine navigation   
 We assumed that this would simply adding a Search bar where necessary.  
-Estimated/Actual Time: 0.5 hrs / ? hrs  
+Estimated/Actual Time: 0.5 hrs / 0.5 hrs  
 ### 5.  Refine splash page  
 Similar to navigation, this is likely adding a Search bar to the front and making final pretty adjustments.  
 Estimated/Actual Time: 1 hr / ? hrs
@@ -40,7 +40,7 @@ As it currently stands, the critique would be rather easy to make. We're giving 
 Estimated/Actual Time: 1 hr / 2 hrs  
 ### 13.  Write Critique for own website
 Writing the final critique after the group agrees on what to talk about should be no problem. We want to make the report as accurate as possible and that it gets reviewed plenty of times.  
-Estimated/Actual Time: 3 hrs / ? hrs  
+Estimated/Actual Time: 3 hrs / 3 hrs  
 ### 14.  Update Wiki / Improve Technical Report
 Rather straightforward and simple task. Still it needs to be done.  
 Estimated/Actual Time: 1.5 hrs / 3 hrs
