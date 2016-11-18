@@ -10,16 +10,16 @@ We feel that our models and UML are complete and didn't require further improvem
 Estimated/Actual Time: 0 hrs / 0 hrs
 ### 3. Refine unit tests  
 The problem here is that everyone needs to contribute a little so the score ended up being 8.  
-Estimated/Actual Time: 3 hrs / ? hrs  
+Estimated/Actual Time: 3 hrs / 1 hr  
 ### 4. Refine navigation   
 We assumed that this would simply adding a Search bar where necessary.  
 Estimated/Actual Time: 0.5 hrs / 0.5 hrs  
 ### 5.  Refine splash page  
 Similar to navigation, this is likely adding a Search bar to the front and making final pretty adjustments.  
-Estimated/Actual Time: 1 hr / ? hrs
+Estimated/Actual Time: 1 hr / 0.5 hrs  
 ### 6.  Refine bootstrap  
-We're pretty unclear about this. May delete later.  
-Estimated/Actual Time: ? hrs / ? hrs  
+Not necessary.  
+Estimated/Actual Time: - hrs / - hrs  
 ### 7.  Multi-word search must show 'and' results followed by 'or' results  
 This is half of the bulk that is the search implementation. Ranked rather highly with 5s and 8s.  
 Estimated/Actual Time: 8 hrs / 1.5 hrs  
@@ -46,7 +46,7 @@ Rather straightforward and simple task. Still it needs to be done.
 Estimated/Actual Time: 1.5 hrs / 3 hrs
 ### 15.  Implement Finished Search Bar
 The bulk of the project goes here. Obviously the most difficult story for us this phase.  
-Estimated/Actual Time: 13 hrs / ? hrs
+Estimated/Actual Time: 13 hrs / 5 hrs
 ### 16.  Data Visualization of GreekMythology API
 As it currently stands, GreekMythology provides no API for us so we are technically finished until they do so.  
 Estimated/Actual Time: 8 hrs / - hrs
